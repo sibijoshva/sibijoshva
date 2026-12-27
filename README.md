@@ -83,3 +83,15 @@
 </p>
 
 <p align="center">📧 <b>sibijoshva@gmail.com</b></p>
+
+## 🎮 Play my game
+
+<p align="center">
+<a href="https://sibijoshva.netlify.app/game/"><img src="https://img.shields.io/badge/%E2%9C%82%20Play%20Cut%20Master-ffb454?style=for-the-badge" alt="Play Cut Master"></a>
+</p>
+
+<p align="center">Tap CUT right on the marker. How high can you score?</p>
+
+---
+
+<p align="center">✨ <a href="https://sibijoshva.netlify.app">Visit my website</a></p>
