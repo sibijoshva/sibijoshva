@@ -1,122 +1,72 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" alt="Sibi Joshva S — GitHub Profile Banner">
-</picture>
-
-<h2 align="center">👋 Hi, I'm Sibi Joshva S</h2>
+<p align="center"><a href="https://sibijoshva.netlify.app"><img src="./assets/banner.svg" width="100%" alt="Sibi Joshva S. Video editor, content creator, UI/UX design"></a></p>
 
 <p align="center">
-  🎬 Video Editor &nbsp;•&nbsp;
-  🎨 UI/UX Designer &nbsp;•&nbsp;
-  📱 Content Creator
+<a href="https://sibijoshva.netlify.app"><img src="https://img.shields.io/badge/Visit%20my%20website-0e6f77?style=for-the-badge&logo=netlify&logoColor=white" alt="Visit my website"></a>
+<a href="https://www.instagram.com/sasukee_lx2"><img src="https://img.shields.io/badge/Follow%20on%20Instagram-d6249f?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram"></a>
 </p>
+
+<p align="center">BCA graduate, content creator and digital product seller, with a UI/UX design internship behind me.</p>
+
+<h2 align="center">▶ Watch my edits</h2>
 
 <p align="center">
-  📍 Erode, Tamil Nadu, India &nbsp;•&nbsp; 🎓 BCA Graduate
+<a href="https://sibijoshva.netlify.app/#edits"><img src="./assets/edit1.gif" width="23%" alt="Preview of edit 1"></a>
+<a href="https://sibijoshva.netlify.app/#edits"><img src="./assets/edit2.gif" width="23%" alt="Preview of edit 2"></a>
+<a href="https://sibijoshva.netlify.app/#edits"><img src="./assets/edit3.gif" width="23%" alt="Preview of edit 3"></a>
+<a href="https://sibijoshva.netlify.app/#edits"><img src="./assets/edit4.gif" width="23%" alt="Preview of edit 4"></a>
 </p>
 
----
+<p align="center"><b><a href="https://sibijoshva.netlify.app/#edits">Watch all videos with sound →</a></b></p>
 
-## 🚀 About Me
+## 🛍️ Get my editing stuff
 
-Creative and motivated BCA graduate with a foundation in HTML, UI/UX design and digital content creation.
-
-I have 3 years of hands-on experience in video editing and enjoy combining creativity with technology to create engaging digital content.
-
-I'm interested in learning new technologies, improving my design skills and building creative digital experiences.
-
----
-
-## 🎓 Education
-
-Bachelor of Computer Applications (BCA)  
-K S Rangasamy College of Arts and Science (Autonomous), Tiruchengode  
-2023 – 2026
-
-Higher Secondary Certificate (HSC)  
-SVN Matric Higher Secondary School  
-2021 – 2022
-
-Secondary School Leaving Certificate (SSLC)  
-SVN Matric Higher Secondary School  
-2019 – 2020
-
----
+| What | Where to ask |
+|---|---|
+| 🎬 Video editing | [Instagram](https://www.instagram.com/sasukee_lx2) |
+| 📦 Editing assets | [Telegram](https://t.me/Sasukee46) |
+| 📢 Telegram channels | [Telegram](https://t.me/Sasukee46) |
 
 ## 🛠️ Skills
 
-- 🎬 Video Editing
-- 🎨 UI/UX Design
-- 🌐 HTML
-- 📱 Content Creation
-- ⏱️ Time Management
-- 🚀 Quick Learning
+`Video editing` `Content creation` `UI/UX design` `Social media posting` `Selling digital products` `Communication` `Teamwork` `Time management` `Quick learning`
 
----
+## 📄 Resume
 
-## 💼 Internship
+<details>
+<summary><b>Experience</b></summary>
+<br>
 
-### UI/UX Designer Intern — Optimis V
+**Content creator and digital product seller (self-employed)** · 3 years
+- Edit videos and post them on social media.
+- Sell editing assets and Telegram channels through Instagram and Telegram.
 
-June 2025 · 15-day Internship
+**UI/UX designer intern, Optimis V** · From 1 June 2025, 15 days
+- Completed practical tasks and project activities.
+- Gained exposure to UI/UX design, teamwork and industry practices.
 
-- Worked on practical UI/UX tasks
-- Gained hands-on experience with front-end development
-- Worked with a team on real-world projects
-- Improved UI/UX and professional skills
-- Gained exposure to industry practices
+</details>
 
----
+<details>
+<summary><b>Education</b></summary>
+<br>
 
-## 🏆 Certifications
+- **Bachelor of Computer Applications**, K.S. Rangasamy College of Arts and Science (Autonomous), Tiruchengode · 2023 to 2026
+- **Higher Secondary Certificate, 76%**, SVN Matric Higher Secondary School · 2021 to 2022
+- **SSLC**, SVN Matric Higher Secondary School · 2019 to 2020
 
-| Certification | Year |
-|---|---:|
-| Innovating with Google Cloud AI | 2026 |
-| Power BI for Beginners | 2026 |
+</details>
 
----
+**Languages:** Tamil and English
 
-## 🌐 Languages
-
-- 🇮🇳 Tamil
-- 🌎 English
-
----
-
-## 📊 GitHub Activity
+## 🔗 Connect with me
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sibijoshva&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats">
+<a href="https://youtube.com/@sasukelx2"><img src="https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<a href="https://www.linkedin.com/in/sibi-joshva-4538b0292"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://t.me/Sasukee46"><img src="https://img.shields.io/badge/Telegram-229ed9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+<a href="https://www.facebook.com/share/1DurutVrWb/"><img src="https://img.shields.io/badge/Facebook-1877f2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+<a href="https://www.instagram.com/sibi_joshva"><img src="https://img.shields.io/badge/Instagram%20personal-7b2ff7?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram personal"></a>
+<a href="mailto:sibijoshva@gmail.com"><img src="https://img.shields.io/badge/Gmail-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sibijoshva&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
-</p>
-
----
-
-## 🔗 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/sibijoshva">
-    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/sibi-joshva-4538b0292">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://youtube.com/@sasukelx2">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-  </a>
-</p>
-
-<p align="center">
-  📧 <b>sibijoshva@gmail.com</b>
-</p>
-
----
-
-<p align="center">
-  <i>Creating. Editing. Learning. Building.</i>
-</p>
+<p align="center">📧 <b>sibijoshva@gmail.com</b></p>
