@@ -26,9 +26,22 @@
 | 📦 Editing assets | [Telegram](https://t.me/Sasukee46) |
 | 📢 Telegram channels | [Telegram](https://t.me/Sasukee46) |
 
-## 🛠️ Skills
+## 🛠️ Skills and topics
 
-`Video editing` `Content creation` `UI/UX design` `Social media posting` `Selling digital products` `Communication` `Teamwork` `Time management` `Quick learning`
+<p align="center">
+<img src="https://img.shields.io/badge/Video%20Editing-0e6f77?style=for-the-badge" alt="Video Editing">
+<img src="https://img.shields.io/badge/Content%20Creation-d6249f?style=for-the-badge" alt="Content Creation">
+<img src="https://img.shields.io/badge/UI%2FUX%20Design-7b2ff7?style=for-the-badge" alt="UI/UX Design">
+<img src="https://img.shields.io/badge/Short%20Videos-e8590c?style=for-the-badge" alt="Short Videos">
+<img src="https://img.shields.io/badge/Social%20Media-1877f2?style=for-the-badge" alt="Social Media">
+<img src="https://img.shields.io/badge/Digital%20Products-b45309?style=for-the-badge" alt="Digital Products">
+<img src="https://img.shields.io/badge/Editing%20Assets-0f766e?style=for-the-badge" alt="Editing Assets">
+<img src="https://img.shields.io/badge/Telegram%20Channels-229ed9?style=for-the-badge" alt="Telegram Channels">
+<img src="https://img.shields.io/badge/Communication-be123c?style=for-the-badge" alt="Communication">
+<img src="https://img.shields.io/badge/Teamwork-4d7c0f?style=for-the-badge" alt="Teamwork">
+<img src="https://img.shields.io/badge/Time%20Management-6d28d9?style=for-the-badge" alt="Time Management">
+<img src="https://img.shields.io/badge/Quick%20Learning-0369a1?style=for-the-badge" alt="Quick Learning">
+</p>
 
 ## 📄 Resume
 
